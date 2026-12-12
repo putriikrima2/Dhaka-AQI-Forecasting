@@ -139,7 +139,9 @@ An independent execution was performed using a local environment with the depend
 
 The original dataset is also publicly available through its Mendeley Data source.
 
-A tagged release of the research code will be archived through Zenodo to provide a permanent, version-specific research-code record and DOI.
+The research code and dataset are archived on Zenodo as a version-specific release (v1.0.0).
+
+**DOI:** https://doi.org/10.5281/zenodo.25134096
 
 ## Code Availability
 
@@ -147,4 +149,4 @@ The research code and dataset used in this study are publicly available at:
 
 https://github.com/putriikrima2/Dhaka-AQI-Forecasting
 
-**Archived release DOI:** To be added after the Zenodo release is published.
+**Archived release DOI:** https://doi.org/10.5281/zenodo.25134096
