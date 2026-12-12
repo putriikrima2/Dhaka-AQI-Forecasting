@@ -1,8 +1,11 @@
+# Exact environment used for every result in the manuscript.
+# Python 3.13.18 (Google Colab); results were also reproduced bit-for-bit in an independent
+# environment pinned to these versions.
 numpy==2.4.6
 pandas==2.2.3
+scipy==1.18.1
 scikit-learn==1.6.1
 xgboost==3.4.1
 lightgbm==4.6.0
-matplotlib==3.10.0
-scipy==1.16.3
-  
+matplotlib==3.11.2
+openpyxl==3.1.5
